@@ -1,7 +1,8 @@
 Welcome to the Open-Source-Software wiki!
 
 
-The problem area that your software is researching
-Existing Software that addresses similar problems and how yours will be different or better
-The technology you are using and
-The end product (One or two paragraphs). Note that this is preliminary, but you need to be thinking about your project and this should be a good first iteration of it.
+
+The problem area that your software is researching or a technology or technologies that you might want to explore.
+Existing Software that addreses similar problems and how yours will be different or better; or examples of projects in your area of interest. Check out LinksforPossibleProjects.md in the resoures area to get ideas of both.
+Potential technologies you will use in your project; or any ideas about how where your technology might fit.
+The end product or goal.
